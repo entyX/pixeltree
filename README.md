@@ -14,6 +14,26 @@ the result is real pixel art, with exact sizes, hard edges and locked palettes. 
 
 It does not animate or draw 4 or 8 directions yet.
 
+## Samples
+
+Eight themes, all drawn by the local models on one Mac. Only the words changed: Pixeltree has no built-in style.
+
+<table>
+<tr><td><img src="docs/samples/blossom.png" alt="Spring shrine: a backdrop, a hero, a creature and an item in pixel art"><br><b>Spring shrine</b></td><td><img src="docs/samples/neon.png" alt="Neon city: a backdrop, a hero, a creature and an item in pixel art"><br><b>Neon city</b></td></tr>
+<tr><td><img src="docs/samples/frost.png" alt="Frozen pass: a backdrop, a hero, a creature and an item in pixel art"><br><b>Frozen pass</b></td><td><img src="docs/samples/ember.png" alt="Volcano: a backdrop, a hero, a creature and an item in pixel art"><br><b>Volcano</b></td></tr>
+<tr><td><img src="docs/samples/reef.png" alt="Sunken temple: a backdrop, a hero, a creature and an item in pixel art"><br><b>Sunken temple</b></td><td><img src="docs/samples/haunted.png" alt="Haunted forest: a backdrop, a hero, a creature and an item in pixel art"><br><b>Haunted forest</b></td></tr>
+<tr><td><img src="docs/samples/dunes.png" alt="Desert oasis: a backdrop, a hero, a creature and an item in pixel art"><br><b>Desert oasis</b></td><td><img src="docs/samples/orbit.png" alt="Moon base: a backdrop, a hero, a creature and an item in pixel art"><br><b>Moon base</b></td></tr>
+</table>
+
+Backdrops are 320x180 from FLUX.2 klein, sprites 64x64 from RD Flow, shown 3x larger. No pixels were touched up by hand. Each is
+the best of 3 or 4 versions, and the moon base needed a second prompt. The neon courier, for example, was:
+
+> A courier in a dark hooded jacket with a glowing cyan visor, magenta stripes on the sleeves, heavy boots and a square backpack,
+> full body, side view facing right
+
+You may use the sample art under the MIT licence, except that RD Flow's licence does not allow its images (the sprites) to be used
+to train models.
+
 ## What you need
 
 - A Mac with Apple silicon. Built and tested on one machine only: M5 Pro, 24 GB memory, macOS 26.6. Less memory is untested.
