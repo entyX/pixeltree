@@ -1,0 +1,23 @@
+[
+ {"id":"knight","kind":"sprite","text":"a stocky armoured knight in dull teal plate with a flat bucket helm, one narrow glowing amber visor slit, a tattered rust-red half cape and a short broad mace held low, standing, three-quarter front view"},
+ {"id":"wizard","kind":"sprite","text":"an old wizard in a heavy layered indigo robe with bone-white trim, a wide drooping hood, a long braided grey beard and a crooked staff topped with a cracked green crystal, standing, three-quarter front view"},
+ {"id":"scout","kind":"sprite","text":"a lean desert scout with a pale sand hood, dark goggles with one cyan lens, a long scarf blowing left, wrapped forearms and a slim rifle across the back, standing, three-quarter front view"},
+ {"id":"robot","kind":"sprite","text":"a small round maintenance robot with a dented cream shell, a single wide orange eye, two stubby legs, one claw arm and a bent antenna, standing, three-quarter front view"},
+ {"id":"insect","kind":"sprite","text":"a hunched insect creature with a glossy plum carapace, four thin legs, two scythe forelimbs, a cluster of pale yellow eyes and a glowing lime abdomen, side view"},
+ {"id":"boss","kind":"sprite","text":"a massive stone golem boss overgrown with dark moss, huge uneven fists, a small sunken head, and a molten orange core glowing through cracks in its chest, front view"},
+ {"id":"slime","kind":"sprite","text":"a squat translucent turquoise slime with a darker core, a small skull floating inside, one bright highlight and a flattened base, front view"},
+ {"id":"sword","kind":"sprite","text":"a wide curved sword with a chipped dark steel blade, a thin violet energy edge, a brass crossguard shaped like folded wings and a leather grip, diagonal, point at the upper right"},
+ {"id":"rifle","kind":"sprite","text":"a chunky energy rifle with a matte navy body, exposed copper coils, a glowing cyan chamber and a short barrel, side view, pointing right"},
+ {"id":"shield","kind":"sprite","text":"a tall kite shield of dark wood with worn iron bands, a central brass sun with eight short rays and one deep claw scratch, front view"},
+ {"id":"potion","kind":"sprite","text":"a squat round glass potion bottle with glowing magenta liquid, small bubbles, a cork wrapped in twine and a blank paper tag, front view"},
+ {"id":"chest","kind":"sprite","text":"an open wooden treasure chest with black iron corners, a curved lid, blue crystals and coins heaped inside, light spilling upward, three-quarter view"},
+ {"id":"chair","kind":"sprite","text":"a high-backed wooden chair with a faded green cushion, carved armrests and one cracked leg, three-quarter view"},
+ {"id":"tree","kind":"sprite","text":"a twisted dead tree with a thick spiralling trunk, bare hooked branches, shelf fungus glowing pale blue and exposed roots, front view"},
+ {"id":"rocks","kind":"sprite","text":"a cluster of four angular slate rocks of different sizes with cool grey planes, moss along the top edges and small pebbles at the base, top-down three-quarter view"},
+ {"id":"hut","kind":"sprite","text":"a small round stone hut with a sagging slate roof, a crooked chimney, one warm lit window and a plank door, top-down three-quarter view"},
+ {"id":"plant","kind":"sprite","text":"an alien carnivorous plant with thick teal stems, a split crimson bulb lined with pale thorns and two glowing yellow seed pods, front view"},
+ {"id":"terrain","kind":"tile","text":"seamless top-down ground texture of dark cracked violet flagstones with patches of deep green moss, low contrast, evenly lit, no objects"},
+ {"id":"parallax","kind":"scene","text":"side-scrolling game background of a ruined alien observatory on distant cliffs at dusk, layered silhouettes, dark violet foreground, hazy teal middle distance, pale peach horizon, no characters"},
+ {"id":"healthbar","kind":"sprite","text":"an empty horizontal game health bar frame of dark riveted metal with a round socket on the left end and a hollow centre, no text, front view"},
+ {"id":"panel","kind":"sprite","text":"a square game menu panel with a dark slate centre and a carved brass border with matching corner ornaments, symmetrical, no text, front view"}
+]

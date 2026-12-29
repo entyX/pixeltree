@@ -1,0 +1,10 @@
+.venv/
+models/
+vendor/
+bench/out/
+__pycache__/
+projects/
+*.log
+build/
+CLAUDE.local.md
+.DS_Store

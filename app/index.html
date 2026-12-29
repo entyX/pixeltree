@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Pixeltree</title>
+<link rel="stylesheet" href="/app/style.css">
+</head>
+<body class="home" data-mode="create">
+<div id="scenery" aria-hidden="true"></div>
+<aside id="lib" aria-label="Your work">
+  <div id="brand">Pixeltree</div>
+  <button id="fresh" class="ghost">New idea</button>
+  <div class="cap"><h3>Projects</h3><button id="new" class="icon ghost" title="New project" aria-label="New project"></button></div>
+  <nav id="tabs" aria-label="Projects"></nav>
+  <div id="library">
+  <div id="libtop">
+    <label class="search"><input id="search" type="search" placeholder="Search your art" aria-label="Search your art"></label>
+    <button id="import" class="icon" title="Import pictures from your Mac" aria-label="Import pictures"></button>
+  </div>
+  <div id="filters" role="group" aria-label="Show"></div>
+  <div id="grid"></div>
+  <div id="picked" hidden></div>
+  </div>
+  <div id="low"><button id="openlib" class="ghost">Library</button><button id="look" class="ghost">Art style</button></div>
+</aside>
+<header id="bar">
+  <nav id="modes" aria-label="Workspace"><button data-mode="create">Chat</button><button data-mode="edit">Edit</button><button data-mode="scene">Scene</button></nav>
+  <div id="busy" role="status"></div>
+</header>
+<main>
+  <section id="create" aria-label="Create"><div id="feed"></div><div id="composer"></div></section>
+  <section id="edit" aria-label="Edit" hidden></section>
+  <section id="scene" aria-label="Scene" hidden></section>
+</main>
+<aside id="side" aria-label="Details"></aside>
+<div id="toasts" role="status" aria-live="polite"></div>
+<input id="files" type="file" accept="image/*" multiple hidden>
+<script type="module" src="/app/main.js"></script>
+</body>
+</html>
